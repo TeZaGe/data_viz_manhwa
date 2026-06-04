@@ -1,0 +1,17 @@
+# Scraping & Data
+requests
+beautifulsoup4
+pandas
+numpy
+
+# Machine Learning
+scikit-learn
+scipy
+
+# Dashboarding
+streamlit
+plotly
+
+# Base de données (si tu connectes Postgres plus tard)
+psycopg2-binary
+sqlalchemy
