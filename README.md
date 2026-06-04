@@ -58,7 +58,7 @@ Si vous souhaitez faire tourner le projet sur votre machine locale :
 
 1. Cloner le dêpot
 ```bash
-git clone [https://github.com/TeZaGe/data_viz_manhwa.git](https://github.com/TeZaGe/data_viz_manhwa.git)
+git clone https://github.com/TeZaGe/data_viz_manhwa.git
 cd data_viz_manhwa
 ```
 

@@ -6,7 +6,7 @@ import plotly.express as px
 import os
 
 # ---CONFIGURATION DE LA PAGE ---
-st.set_page_config(page_title="Manhwa Recommender", page_icon="📖", layout="wide")
+st.set_page_config(page_title="Manhwa Recommender", page_icon="", layout="wide")
 
 # ---CHARGEMENT DES DONNÉES ET DU MODÈLE ---
 @st.cache_data
