@@ -1,1 +1,37 @@
 venv*
+# ==========================================
+# Environnements Virtuels
+# ==========================================
+venv/
+env/
+.env
+
+# ==========================================
+# Fichiers générés par Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================================
+# Jupyter Notebooks
+# ==========================================
+.ipynb_checkpoints/
+
+# ==========================================
+# Données et Modèles (Bonnes pratiques)
+# ==========================================
+# *.csv  <-- (Optionnel : Décommente cette ligne si ton fichier CSV devient trop gros pour GitHub)
+*.pkl
+*.h5
+
+# ==========================================
+# Streamlit
+# ==========================================
+.streamlit/secrets.toml
+
+# ==========================================
+# Fichiers Système (Windows / Mac)
+# ==========================================
+.DS_Store
+Thumbs.db

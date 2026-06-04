@@ -3,6 +3,7 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 import plotly.express as px
+import os
 
 # ---CONFIGURATION DE LA PAGE ---
 st.set_page_config(page_title="Manhwa Recommender", page_icon="📖", layout="wide")
@@ -11,7 +12,9 @@ st.set_page_config(page_title="Manhwa Recommender", page_icon="📖", layout="wi
 @st.cache_data
 def load_data():
     # Charge le CSV que nous avons créé à l'étape précédente
-    df = pd.read_csv("manhwa_dataset.csv")
+    dossier_actuel = os.path.dirname(os.path.abspath(__file__))
+    chemin_fichier = os.path.join(dossier_actuel, "manhwa_dataset.csv")
+    df = pd.read_csv(chemin_fichier)
     df['combined_features'] = df['genres'].fillna('') + " " + df['tags'].fillna('') + " " + df['description'].fillna('')
     return df
 
